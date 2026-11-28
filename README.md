@@ -91,8 +91,8 @@ OS name: "linux", version: "7.0.0-38-generic", arch: "amd64", family: "unix"
 
 `scholarship()` дахь `gpa >= 3.8` нөхцөлийг `gpa > 3.8` болгож гараар өөрчилсөн (`results/mvn-test-manual-mutant.txt`).
 
-- Унасан тест: `<mvn test-ийн гаралтаас ЯГ хуул>`
-- Алдааны мөр: `<expected: <100> but was: <70>>`
+- Унасан тест: `ScholarshipCalculatorTest.scholarship_boundary_100` (мөр 119). Нийт 19 тестээс 1 нь унав (`Tests run: 19, Failures: 1`).
+- Алдааны мөр: `expected: <100> but was: <70>`. 3.8 голч, 15 кредитэд 100% тэтгэлэг өгөх ёстой байтал `gpa > 3.8` болсон тул 70% буцсан.
 - Дараа нь `git restore src/main` хийж мутацитай кодыг commit хийгээгүй.
 
 **Өөрийн equivalent мутант:** `gpa()` дахь `default: break;` мөрийг устгав. "F" дүнгийн үед `total`-д юу ч нэмэгддэггүй бөгөөд default салаа устсан ч гаралт яг ижил байх тул ямар ч тест үүнийг барьж чадахгүй. Зан төлөв өөрчлөгдөхгүй учир equivalent мутант юм.
