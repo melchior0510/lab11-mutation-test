@@ -72,7 +72,7 @@ OS name: "linux", version: "7.0.0-38-generic", arch: "amd64", family: "unix"
 
 Ангилал бүрийн үндэслэл: эдгээр бүх өөрчлөлт нь кодын бодит зан төлөвийг (буцаах утга, зааг) өөрчилдөг тул equivalent биш, тестүүд нь л дутуу байсан.
 
-> Equivalent мутант: эхний хэмжилтэд equivalent гэж үзэх мутант олдоогүй. Эцсийн (B2) тайлангаас амьд үлдсэн нь байвал энд нэмж үндэслэнэ.
+> **Equivalent мутант (B2-ийн дараа амьд үлдсэн 4):** бүгд 36-р мөр (`switch (letterGrade(s))`, `gpa()` метод), `RemoveConditionalMutator_EQUAL_ELSE` — "replaced equality check with false". Java нь String switch-ийг `hashCode()`-оор салгаж дараа нь `equals()`-ээр шалгадаг. `letterGrade()` нь зөвхөн "A", "B", "C", "D", "F" буцаадаг бөгөөд hashCode нь давхцдаггүй (65, 66, 67, 68, 70). Тиймээс hash таарсан бол мөр заавал таарна, `equals` шалгалт илүү. Үүнийг устгасан ч гаралт ижил байх тул equivalent. Эдгээрийг хасвал 67/67 буюу Test Strength 100%.
 
 ## B: Тестүүдийг хүчтэй болгох
 
